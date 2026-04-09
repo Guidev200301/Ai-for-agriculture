@@ -1,0 +1,5 @@
+{
+  "name": "CropDoc",
+  "description": "AI-powered crop disease detector for smallholder farmers in Sub-Saharan Africa. Supports English, French, and Portuguese.",
+  "requestFramePermissions": ["camera"]
+}
